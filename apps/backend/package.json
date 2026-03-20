@@ -1,0 +1,10 @@
+{
+  "name": "backend",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "./venv/bin/python manage.py runserver",
+    "migrate": "./venv/bin/python manage.py migrate",
+    "makemigrations": "./venv/bin/python manage.py makemigrations"
+  }
+}
